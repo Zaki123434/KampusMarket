@@ -43,7 +43,7 @@ ditangani secara eksplisit di setiap layar.
 
 <div align="center">
 
-| Login | Katalog (Home) | Detail Produk | Wishlist |
+| Login | Katalog (Home) | Profile | Wishlist |
 |---|---|---|---|
 | <img src="./assets/screenshots/login.png" width="200"/> | <img src="./assets/screenshots/home.png" width="200"/> | <img src="./assets/screenshots/profile.png" width="200"/> | <img src="./assets/screenshots/wishlist.png" width="200"/> |
 
@@ -60,7 +60,7 @@ ditangani secara eksplisit di setiap layar.
 | Penyimpanan Lokal | `AsyncStorage` (sesi login & wishlist) |
 | Sumber Data | [dummyjson.com/products](https://dummyjson.com/products) |
 
-## 🚀 Cara Menjalankan
+##  Cara Menjalankan
 
 ```bash
 # 1. Install dependency
@@ -73,7 +73,7 @@ npx expo start
 Lalu scan QR code dengan aplikasi **Expo Go** (Android/iOS), atau tekan `a` untuk
 membuka Android Emulator / `i` untuk iOS Simulator.
 
-> ⚠️ **Soal versi SDK:** Project ini menargetkan **Expo SDK 54**. Jika Expo Go di
+>  **Soal versi SDK:** Project ini menargetkan **Expo SDK 54**. Jika Expo Go di
 > HP kamu menampilkan error "project is incompatible... SDK X vs SDK Y", update
 > Expo Go ke versi terbaru dari Play Store/App Store, atau jalankan
 > `npx expo install --fix` untuk menyesuaikan versi dependency secara otomatis.
